@@ -1,0 +1,5 @@
+make your payment to this account
+<a 
+href="intent://account/login#intent;scheme=bankofamerica;package=com
+.bankofamerica;end">open bank of america app
+</a>

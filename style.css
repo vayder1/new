@@ -1,0 +1,58 @@
+
+h1
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align:center;
+    color: rgb(77, 16, 16);
+}
+h2
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: left;
+    font-size: medium;
+    color: navy
+}
+ul
+{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style: upper-roman;
+    list-style-type: circle;
+    padding-left: 20px;
+    border: 1px;
+    color: black
+}
+header{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 90px;
+    color: rgb(212, 184, 184);
+}
+table{
+    color:black;
+}
+label{
+    color: black;
+}
+#br{
+    word-spacing: 30px;
+}
+a{
+    text-shadow: 0dvb;
+    text-decoration: none;
+    text-spacing-trim: 20px;
+}
+.container{
+    width: 100%;
+    background-color: black
+    size: 50px;
+    height: 300px
+    padding:20px 10px 10px 20px;
+.box{
+    width:800px;
+    height:600px;
+    background-color: black;
+    padding-left: 60px;
+    background-image: url(./group.jpg)
+}
+
+
